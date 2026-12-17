@@ -17,6 +17,12 @@
 
 I design and ship software where AI agents, personal knowledge, and real-world operations meet. My work spans production web platforms, developer tools for Obsidian and agent runtimes, and empirical research on how language models understand code changes.
 
+## Experience
+
+- **Founder, Xia** (Jun 2026 – present): building [Odysseus](https://github.com/GoBeromsu/ody-releases), a Mac app that protects focus by keeping the commitments you set with a clear mind.
+- **Co-founder & CTO, Senior AI Lab** (Jun 2026 – Oct 2026): led technology for SeeON, a CCTV-based AI system that helps nursing-home staff spot fall and bed-exit risks in real time. Designed the architecture end to end across the dashboard, product API, edge runtime (NVIDIA DeepStream, ONNX Runtime), and data and model pipelines, and piloted it at a partner nursing home.
+- **Upstage**: AI Ambassador, 2nd cohort (Mar 2026 – Sep 2026); freelance Applied AI Engineer for agent-workflow lab materials (Apr 2026 – May 2026).
+
 ## Selected work
 
 | Project | What it is | Role |
@@ -41,7 +47,6 @@ Conducted at the University of Sheffield.
 
 ## Teaching and community
 
-- Upstage AI Ambassador (2nd cohort, 2026)
 - Hands-on generative AI and Agent Skill workshops for universities, including Chonnam National University and DGIST
 
 ## What guides me
