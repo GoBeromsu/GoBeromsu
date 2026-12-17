@@ -42,7 +42,7 @@ I hold an MSc in Advanced Computer Science from [the University of Sheffield](ht
 
 ## Find me
 
-[Website](https://beomsukoh.com/) · [YouTube](https://www.youtube.com/@beomsuKoh) · [LinkedIn](https://www.linkedin.com/in/beomsu-koh/) · [X](https://x.com/BeromArtDev) · [Instagram](https://www.instagram.com/hebrews_0218/) · [Threads](https://www.threads.com/@hebrews_0218)
+[Website](https://beomsukoh.com/) · [YouTube](https://www.youtube.com/@beomsuKoh) · [LinkedIn](https://www.linkedin.com/in/beomsu-koh/) · [X](https://x.com/beomsu_koh) · [Instagram](https://www.instagram.com/beomsu_koh/) · [Threads](https://www.threads.com/@beomsu_koh)
 
 ## Artwork
 
